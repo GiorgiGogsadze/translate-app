@@ -3085,7 +3085,4 @@ const spanish_a2_2 = [
   },
 ];
 
-const spanish_a2 = [
-  // ...spanish_a2_1,
-  ...spanish_a2_2,
-];
+const spanish_a2 = [...spanish_a2_1, ...spanish_a2_2];

@@ -731,7 +731,7 @@ const spanish_a1 = [
   },
   {
     word: "cómoda",
-    definition: "comfortable",
+    definition: "comfortable (feminine)",
     audio: "audios/spanish/spanish_a1/cómoda.mp3",
   },
   {
@@ -891,7 +891,7 @@ const spanish_a1 = [
   },
   {
     word: "la medicina",
-    definition: "medicine",
+    definition: "the medicine",
     audio: "audios/spanish/spanish_a1/la_medicina.mp3",
   },
   {
@@ -1521,7 +1521,7 @@ const spanish_a1 = [
   },
   {
     word: "su",
-    definition: "his/her (formal)",
+    definition: "his/her",
     audio: "audios/spanish/spanish_a1/su.mp3",
   },
   {
@@ -1691,7 +1691,7 @@ const spanish_a1 = [
   },
   {
     word: "qué tal",
-    definition: "how are you",
+    definition: "what's up",
     audio: "audios/spanish/spanish_a1/qué_tal.mp3",
   },
   {
@@ -1886,7 +1886,7 @@ const spanish_a1 = [
   },
   {
     word: "muchos",
-    definition: "many (masculine)",
+    definition: "many (plural masculine)",
     audio: "audios/spanish/spanish_a1/muchos.mp3",
   },
   {
@@ -2086,7 +2086,7 @@ const spanish_a1 = [
   },
   {
     word: "estamos",
-    definition: "we are",
+    definition: "we are (temporary)",
     audio: "audios/spanish/spanish_a1/estamos.mp3",
   },
   {
@@ -2116,7 +2116,7 @@ const spanish_a1 = [
   },
   {
     word: "están",
-    definition: "they are",
+    definition: "they are (temporary)",
     audio: "audios/spanish/spanish_a1/están.mp3",
   },
   {
@@ -2313,11 +2313,6 @@ const spanish_a1 = [
     word: "leer este",
     definition: "to read this",
     audio: "audios/spanish/spanish_a1/leer_este.mp3",
-  },
-  {
-    word: "tú bebes",
-    definition: "you drink",
-    audio: "audios/spanish/spanish_a1/tú_bebes.mp3",
   },
   {
     word: "beben",
@@ -2521,7 +2516,7 @@ const spanish_a1 = [
   },
   {
     word: "media",
-    definition: "half",
+    definition: "half (feminine)",
     audio: "audios/spanish/spanish_a1/media.mp3",
   },
   {
@@ -2691,7 +2686,7 @@ const spanish_a1 = [
   },
   {
     word: "sobre",
-    definition: "on",
+    definition: "on, about",
     audio: "audios/spanish/spanish_a1/sobre.mp3",
   },
   {
@@ -2765,9 +2760,9 @@ const spanish_a1 = [
     audio: "audios/spanish/spanish_a1/el_plato.mp3",
   },
   {
-    word: "puede traer",
+    word: "puedes traer",
     definition: "can you bring",
-    audio: "audios/spanish/spanish_a1/puede_traer.mp3",
+    audio: "audios/spanish/spanish_a1/puedes_traer.mp3",
   },
   {
     word: "la bebida",
@@ -2781,7 +2776,7 @@ const spanish_a1 = [
   },
   {
     word: "el tinto",
-    definition: "red wine",
+    definition: "the red wine",
     audio: "audios/spanish/spanish_a1/el_tinto.mp3",
   },
   {
@@ -2886,7 +2881,7 @@ const spanish_a1 = [
   },
   {
     word: "escuchar",
-    definition: "to listen to",
+    definition: "to listen",
     audio: "audios/spanish/spanish_a1/escuchar.mp3",
   },
   {
@@ -3216,7 +3211,7 @@ const spanish_a1 = [
   },
   {
     word: "normalmente",
-    definition: "usually",
+    definition: "normally",
     audio: "audios/spanish/spanish_a1/normalmente.mp3",
   },
   {
@@ -3300,9 +3295,9 @@ const spanish_a1 = [
     audio: "audios/spanish/spanish_a1/llamar.mp3",
   },
   {
-    word: "usualmente",
+    word: "soler",
     definition: "usually",
-    audio: "audios/spanish/spanish_a1/usualmente.mp3",
+    audio: "audios/spanish/spanish_a1/soler.mp3",
   },
   {
     word: "ver",
@@ -3336,7 +3331,7 @@ const spanish_a1 = [
   },
   {
     word: "veintiún",
-    definition: "twenty-one",
+    definition: "twenty-one (before masculine noun)",
     audio: "audios/spanish/spanish_a1/veintiún.mp3",
   },
   {
@@ -3405,9 +3400,9 @@ const spanish_a1 = [
     audio: "audios/spanish/spanish_a1/frío.mp3",
   },
   {
-    word: "el puesto",
-    definition: "the stand",
-    audio: "audios/spanish/spanish_a1/el_puesto.mp3",
+    word: "tener puesto",
+    definition: "to wear",
+    audio: "audios/spanish/spanish_a1/tener_puesto.mp3",
   },
   {
     word: "calor",
@@ -3451,7 +3446,7 @@ const spanish_a1 = [
   },
   {
     word: "me",
-    definition: "me",
+    definition: "me (object)",
     audio: "audios/spanish/spanish_a1/me.mp3",
   },
   {
@@ -3761,7 +3756,7 @@ const spanish_a1 = [
   },
   {
     word: "puede",
-    definition: "can",
+    definition: "he/she can",
     audio: "audios/spanish/spanish_a1/puede.mp3",
   },
   {
@@ -4201,7 +4196,7 @@ const spanish_a1 = [
   },
   {
     word: "no lo sé",
-    definition: "I don't know",
+    definition: "I don't know it",
     audio: "audios/spanish/spanish_a1/no_lo_sé.mp3",
   },
   {
@@ -4686,7 +4681,7 @@ const spanish_a1 = [
   },
   {
     word: "el chorizo",
-    definition: "the chorizo",
+    definition: "the sausage",
     audio: "audios/spanish/spanish_a1/el_chorizo.mp3",
   },
   {
@@ -4701,7 +4696,7 @@ const spanish_a1 = [
   },
   {
     word: "llevar",
-    definition: "to wear",
+    definition: "to carry, to wear",
     audio: "audios/spanish/spanish_a1/llevar.mp3",
   },
   {
@@ -4955,9 +4950,9 @@ const spanish_a1 = [
     audio: "audios/spanish/spanish_a1/estudiando.mp3",
   },
   {
-    word: "que estudiar",
-    definition: "to study",
-    audio: "audios/spanish/spanish_a1/que_estudiar.mp3",
+    word: "qué estudiar",
+    definition: "what to study",
+    audio: "audios/spanish/spanish_a1/qué_estudiar.mp3",
   },
   {
     word: "hablando",
@@ -5216,7 +5211,7 @@ const spanish_a1 = [
   },
   {
     word: "todo el mundo",
-    definition: "everyone",
+    definition: "everyone (whole world)",
     audio: "audios/spanish/spanish_a1/todo_el_mundo.mp3",
   },
   {
@@ -5536,7 +5531,7 @@ const spanish_a1 = [
   },
   {
     word: "acá",
-    definition: "here",
+    definition: "over here",
     audio: "audios/spanish/spanish_a1/acá.mp3",
   },
   {
@@ -6541,7 +6536,7 @@ const spanish_a1 = [
   },
   {
     word: "la tuya",
-    definition: "yours",
+    definition: "yours (feminine)",
     audio: "audios/spanish/spanish_a1/la_tuya.mp3",
   },
   {
@@ -6556,7 +6551,7 @@ const spanish_a1 = [
   },
   {
     word: "las nuestras",
-    definition: "ours",
+    definition: "ours (feminine)",
     audio: "audios/spanish/spanish_a1/las_nuestras.mp3",
   },
   {
@@ -6636,7 +6631,7 @@ const spanish_a1 = [
   },
   {
     word: "encontrarme",
-    definition: "to meet up",
+    definition: "to meet up (with me)",
     audio: "audios/spanish/spanish_a1/encontrarme.mp3",
   },
   {
@@ -6661,7 +6656,7 @@ const spanish_a1 = [
   },
   {
     word: "me encuentro",
-    definition: "I feel",
+    definition: "I find myself / I feel",
     audio: "audios/spanish/spanish_a1/me_encuentro.mp3",
   },
   {
@@ -6963,11 +6958,6 @@ const spanish_a1 = [
     word: "morir",
     definition: "to die",
     audio: "audios/spanish/spanish_a1/morir.mp3",
-  },
-  {
-    word: "yo fui",
-    definition: "I went",
-    audio: "audios/spanish/spanish_a1/yo_fui.mp3",
   },
   {
     word: "setecientos",
