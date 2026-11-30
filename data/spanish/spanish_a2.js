@@ -261,12 +261,12 @@ const spanish_a2_1 = [
   },
   {
     word: "vivías",
-    definition: "(you) used to live, (?) did you use to live",
+    definition: "(you) used to live",
     audio: "audios/spanish/spanish_a2/vivías.mp3",
   },
   {
     word: "vivía",
-    definition: "(she) lived, (I) used to live, live",
+    definition: "(I, she, he) used to live",
     audio: "audios/spanish/spanish_a2/vivía.mp3",
   },
   {
@@ -296,7 +296,7 @@ const spanish_a2_1 = [
   },
   {
     word: "nadaba",
-    definition: "(I) used to swim, (I) was swimming, use to swim",
+    definition: "(I) used to swim, was swimming",
     audio: "audios/spanish/spanish_a2/nadaba.mp3",
   },
   {
@@ -321,12 +321,12 @@ const spanish_a2_1 = [
   },
   {
     word: "leías",
-    definition: "(you) were reading, reading, (?) did you use to read",
+    definition: "(you) were reading",
     audio: "audios/spanish/spanish_a2/leías.mp3",
   },
   {
     word: "tenías",
-    definition: "(you) had, (you) used to have",
+    definition: "(you) used to have",
     audio: "audios/spanish/spanish_a2/tenías.mp3",
   },
   {
@@ -336,17 +336,17 @@ const spanish_a2_1 = [
   },
   {
     word: "leía",
-    definition: "(I) used to read, (she) was reading, (she) read",
+    definition: "(I) used to read, (she) was reading",
     audio: "audios/spanish/spanish_a2/leía.mp3",
   },
   {
     word: "tenía",
-    definition: "(he) had, (he) used to have, have",
+    definition: "(I, he, she) used to have",
     audio: "audios/spanish/spanish_a2/tenía.mp3",
   },
   {
     word: "estudiaba",
-    definition: "(I) was studying, trained, (I) used to study",
+    definition: "(I) was studying, (I) used to study",
     audio: "audios/spanish/spanish_a2/estudiaba.mp3",
   },
   {
@@ -376,7 +376,7 @@ const spanish_a2_1 = [
   },
   {
     word: "servir",
-    definition: "serving, to serve, serve",
+    definition: "to serve",
     audio: "audios/spanish/spanish_a2/servir.mp3",
   },
   {
@@ -426,7 +426,7 @@ const spanish_a2_1 = [
   },
   {
     word: "me puede traer",
-    definition: "can you bring me",
+    definition: "can you bring me (usted)",
     audio: "audios/spanish/spanish_a2/me_puede_traer.mp3",
   },
   {
@@ -476,12 +476,12 @@ const spanish_a2_1 = [
   },
   {
     word: "el teatro",
-    definition: "the drama, the theater",
+    definition: "the theater",
     audio: "audios/spanish/spanish_a2/el_teatro.mp3",
   },
   {
     word: "el descanso",
-    definition: "the rest, the break",
+    definition: "the break / rest",
     audio: "audios/spanish/spanish_a2/el_descanso.mp3",
   },
   {
@@ -501,7 +501,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la obra de teatro",
-    definition: "the play",
+    definition: "the play (theatrical)",
     audio: "audios/spanish/spanish_a2/la_obra_de_teatro.mp3",
   },
   {
@@ -541,7 +541,7 @@ const spanish_a2_1 = [
   },
   {
     word: "visitaba",
-    definition: "(he) used to visit, (she) used to visit, (he) visited",
+    definition: "(I, he) used to visit",
     audio: "audios/spanish/spanish_a2/visitaba.mp3",
   },
   {
@@ -656,7 +656,7 @@ const spanish_a2_1 = [
   },
   {
     word: "qué te parece",
-    definition: "What do you think, (?) How does it sound",
+    definition: "(?) What do you think about it",
     audio: "audios/spanish/spanish_a2/qué_te_parece.mp3",
   },
   {
@@ -666,7 +666,7 @@ const spanish_a2_1 = [
   },
   {
     word: "cómo te va",
-    definition: "how's it going",
+    definition: "how's it going (to you)",
     audio: "audios/spanish/spanish_a2/cómo_te_va.mp3",
   },
   {
@@ -701,7 +701,7 @@ const spanish_a2_1 = [
   },
   {
     word: "qué le parece",
-    definition: "(?) what does he think",
+    definition: "(?) what does he think about it",
     audio: "audios/spanish/spanish_a2/qué_le_parece.mp3",
   },
   {
@@ -726,12 +726,12 @@ const spanish_a2_1 = [
   },
   {
     word: "ven",
-    definition: "(they) are seeing / see",
+    definition: "(they) see",
     audio: "audios/spanish/spanish_a2/ven.mp3",
   },
   {
     word: "parece",
-    definition: "(?) does it seem, appears, look",
+    definition: "it seems, appears",
     audio: "audios/spanish/spanish_a2/parece.mp3",
   },
   {
@@ -791,12 +791,12 @@ const spanish_a2_1 = [
   },
   {
     word: "dije",
-    definition: "said, (I) said, (I) told",
+    definition: "(I) said",
     audio: "audios/spanish/spanish_a2/dije.mp3",
   },
   {
     word: "tuve",
-    definition: "(I) had, got, have",
+    definition: "(I) had",
     audio: "audios/spanish/spanish_a2/tuve.mp3",
   },
   {
@@ -811,7 +811,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el campamento",
-    definition: "the campground, camping, camp",
+    definition: "the camping",
     audio: "audios/spanish/spanish_a2/el_campamento.mp3",
   },
   {
@@ -826,7 +826,7 @@ const spanish_a2_1 = [
   },
   {
     word: "tuviste",
-    definition: "(you) had, had, (?) did you have",
+    definition: "(you) had",
     audio: "audios/spanish/spanish_a2/tuviste.mp3",
   },
   {
@@ -866,7 +866,7 @@ const spanish_a2_1 = [
   },
   {
     word: "recibir",
-    definition: "receive, get, to get",
+    definition: "to receive, get",
     audio: "audios/spanish/spanish_a2/recibir.mp3",
   },
   {
@@ -936,7 +936,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el pintado",
-    definition: "the painting",
+    definition: "the painting, (have) painted",
     audio: "audios/spanish/spanish_a2/el_pintado.mp3",
   },
   {
@@ -946,7 +946,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la estufa",
-    definition: "the stove, heater",
+    definition: "the heater, stove",
     audio: "audios/spanish/spanish_a2/la_estufa.mp3",
   },
   {
@@ -971,7 +971,7 @@ const spanish_a2_1 = [
   },
   {
     word: "creo que deberías",
-    definition: "I think you should",
+    definition: "I believe you should (informal singular)",
     audio: "audios/spanish/spanish_a2/creo_que_deberías.mp3",
   },
   {
@@ -996,7 +996,7 @@ const spanish_a2_1 = [
   },
   {
     word: "creo que debería",
-    definition: "I think I should",
+    definition: "I believe I should",
     audio: "audios/spanish/spanish_a2/creo_que_debería.mp3",
   },
   {
@@ -1011,7 +1011,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la espalda",
-    definition: "the back, backs",
+    definition: "the back",
     audio: "audios/spanish/spanish_a2/la_espalda.mp3",
   },
   {
@@ -1056,7 +1056,7 @@ const spanish_a2_1 = [
   },
   {
     word: "descansar",
-    definition: "rest, to rest",
+    definition: "to rest",
     audio: "audios/spanish/spanish_a2/descansar.mp3",
   },
   {
@@ -1146,7 +1146,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el internet",
-    definition: "the Internet, online, web",
+    definition: "the Internet",
     audio: "audios/spanish/spanish_a2/el_internet.mp3",
   },
   {
@@ -1166,12 +1166,12 @@ const spanish_a2_1 = [
   },
   {
     word: "el archivo",
-    definition: "attachment, file",
+    definition: "the file, attachment",
     audio: "audios/spanish/spanish_a2/el_archivo.mp3",
   },
   {
     word: "correcto",
-    definition: "well-mannered, right, correct (masc.)",
+    definition: "correct (masc.)",
     audio: "audios/spanish/spanish_a2/correcto.mp3",
   },
   {
@@ -1236,7 +1236,7 @@ const spanish_a2_1 = [
   },
   {
     word: "las fábricas",
-    definition: "the factories, plants, mills",
+    definition: "the factories",
     audio: "audios/spanish/spanish_a2/las_fábricas.mp3",
   },
   {
@@ -1371,12 +1371,12 @@ const spanish_a2_1 = [
   },
   {
     word: "el tazón",
-    definition: "the bowl, mug",
+    definition: "the big cup, mug",
     audio: "audios/spanish/spanish_a2/el_tazón.mp3",
   },
   {
     word: "aprobar",
-    definition: "to pass, approve, pass",
+    definition: "to pass, approve",
     audio: "audios/spanish/spanish_a2/aprobar.mp3",
   },
   {
@@ -1446,12 +1446,12 @@ const spanish_a2_1 = [
   },
   {
     word: "la carrera",
-    definition: "the degree, career, race",
+    definition: "the race (competition)",
     audio: "audios/spanish/spanish_a2/la_carrera.mp3",
   },
   {
     word: "el equipo",
-    definition: "the gear, team, outfit",
+    definition: "the team, gear",
     audio: "audios/spanish/spanish_a2/el_equipo.mp3",
   },
   {
@@ -1491,12 +1491,12 @@ const spanish_a2_1 = [
   },
   {
     word: "íbamos",
-    definition: "(we) were going, (we) went out, we'd go (pl.)",
+    definition: "(we) were going / used to go",
     audio: "audios/spanish/spanish_a2/íbamos.mp3",
   },
   {
     word: "iban",
-    definition: "(they) went, (they) used to go, going (pl.)",
+    definition: "(they) went, (they) used to go",
     audio: "audios/spanish/spanish_a2/iban.mp3",
   },
   {
@@ -1576,12 +1576,12 @@ const spanish_a2_1 = [
   },
   {
     word: "llorar",
-    definition: "crying, to cry, cry",
+    definition: "to cry",
     audio: "audios/spanish/spanish_a2/llorar.mp3",
   },
   {
     word: "la guerra",
-    definition: "the wartime, war",
+    definition: "the war",
     audio: "audios/spanish/spanish_a2/la_guerra.mp3",
   },
   {
@@ -1631,7 +1631,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el pasajero",
-    definition: "the passenger, temporary",
+    definition: "the passenger",
     audio: "audios/spanish/spanish_a2/el_pasajero.mp3",
   },
   {
@@ -1676,7 +1676,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el asiento",
-    definition: "the chair, seat, seats",
+    definition: "the seat, chair",
     audio: "audios/spanish/spanish_a2/el_asiento.mp3",
   },
   {
@@ -1736,7 +1736,7 @@ const spanish_a2_1 = [
   },
   {
     word: "estábamos",
-    definition: "(we) used to be / were",
+    definition: "(we) used to be / were (temporary)",
     audio: "audios/spanish/spanish_a2/estábamos.mp3",
   },
   {
@@ -1796,7 +1796,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el paraguas",
-    definition: "the umbrella, umbrellas, brolly",
+    definition: "the umbrella",
     audio: "audios/spanish/spanish_a2/el_paraguas.mp3",
   },
   {
@@ -1831,7 +1831,7 @@ const spanish_a2_1 = [
   },
   {
     word: "fresco",
-    definition: "cool, fresh (masc.)",
+    definition: "fresh (masc.)",
     audio: "audios/spanish/spanish_a2/fresco.mp3",
   },
   {
@@ -1871,7 +1871,7 @@ const spanish_a2_1 = [
   },
   {
     word: "reparar",
-    definition: "to fix, to repair, to fix",
+    definition: "to fix, to repair",
     audio: "audios/spanish/spanish_a2/reparar.mp3",
   },
   {
@@ -1881,7 +1881,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la cafetería",
-    definition: "the cafeteria, coffee shop, cafe",
+    definition: "the cafeteria, coffee shop",
     audio: "audios/spanish/spanish_a2/la_cafetería.mp3",
   },
   {
@@ -1921,7 +1921,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el horario",
-    definition: "the schedule, timetable, hour",
+    definition: "the schedule, timetable",
     audio: "audios/spanish/spanish_a2/el_horario.mp3",
   },
   {
@@ -2116,7 +2116,7 @@ const spanish_a2_1 = [
   },
   {
     word: "simple",
-    definition: "simple, simpleton, simple-minded",
+    definition: "simple",
     audio: "audios/spanish/spanish_a2/simple.mp3",
   },
   {
@@ -2156,7 +2156,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la vez",
-    definition: "the time",
+    definition: "the time, turn",
     audio: "audios/spanish/spanish_a2/la_vez.mp3",
   },
   {
@@ -2206,7 +2206,7 @@ const spanish_a2_1 = [
   },
   {
     word: "supo",
-    definition: "know, (she) knew",
+    definition: "(he / she) knew",
     audio: "audios/spanish/spanish_a2/supo.mp3",
   },
   {
@@ -2271,7 +2271,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la mermelada",
-    definition: "the jam, jelly",
+    definition: "the jam",
     audio: "audios/spanish/spanish_a2/la_mermelada.mp3",
   },
   {
@@ -2286,7 +2286,7 @@ const spanish_a2_1 = [
   },
   {
     word: "me lavé",
-    definition: "(I) washed",
+    definition: "(I) washed myself",
     audio: "audios/spanish/spanish_a2/me_lavé.mp3",
   },
   {
@@ -2436,13 +2436,13 @@ const spanish_a2_1 = [
   },
   {
     word: "gastar",
-    definition: "spending, spend, worn",
+    definition: "to spend",
     audio: "audios/spanish/spanish_a2/gastar.mp3",
   },
   {
-    word: "la lista",
-    definition: "the list, ready/smart (fem.)",
-    audio: "audios/spanish/spanish_a2/la_lista.mp3",
+    word: "lista",
+    definition: "ready/smart (fem.)",
+    audio: "audios/spanish/spanish_a2/lista.mp3",
   },
   {
     word: "la variedad",
@@ -2491,7 +2491,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la regla",
-    definition: "the ruler, rule, period",
+    definition: "the ruler, rule",
     audio: "audios/spanish/spanish_a2/la_regla.mp3",
   },
   {
@@ -2541,7 +2541,7 @@ const spanish_a2_1 = [
   },
   {
     word: "darte",
-    definition: "give you",
+    definition: "to give you",
     audio: "audios/spanish/spanish_a2/darte.mp3",
   },
   {
@@ -2561,7 +2561,7 @@ const spanish_a2_1 = [
   },
   {
     word: "darle",
-    definition: "giving, to give him, give her",
+    definition: "to give him / her",
     audio: "audios/spanish/spanish_a2/darle.mp3",
   },
   {
@@ -2591,7 +2591,7 @@ const spanish_a2_1 = [
   },
   {
     word: "a lo largo del",
-    definition: "along, throughout the, along the",
+    definition: "along / throughout the",
     audio: "audios/spanish/spanish_a2/a_lo_largo_del.mp3",
   },
   {
@@ -2606,7 +2606,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la raqueta",
-    definition: "the racket, snowshoe, rake",
+    definition: "the racket",
     audio: "audios/spanish/spanish_a2/la_raqueta.mp3",
   },
   {
@@ -2626,12 +2626,12 @@ const spanish_a2_1 = [
   },
   {
     word: "acampar",
-    definition: "camping, camp",
+    definition: "to camp",
     audio: "audios/spanish/spanish_a2/acampar.mp3",
   },
   {
     word: "el velero",
-    definition: "the sailboat, sail",
+    definition: "the sailboat",
     audio: "audios/spanish/spanish_a2/el_velero.mp3",
   },
   {
@@ -2641,7 +2641,7 @@ const spanish_a2_1 = [
   },
   {
     word: "navegar",
-    definition: "surf, sailing, sail",
+    definition: "to sail",
     audio: "audios/spanish/spanish_a2/navegar.mp3",
   },
   {
@@ -2986,7 +2986,7 @@ const spanish_a2_1 = [
   },
   {
     word: "deciden",
-    definition: "(they) decide, (you all) decide (present tense)",
+    definition: "(they) decide (present tense)",
     audio: "audios/spanish/spanish_a2/deciden.mp3",
   },
   {
@@ -3021,8 +3021,7 @@ const spanish_a2_1 = [
   },
   {
     word: "hacen",
-    definition:
-      "(they) do, (they) make, (you all) do, (you all) make (present tense)",
+    definition: "(they) do",
     audio: "audios/spanish/spanish_a2/hacen.mp3",
   },
   {
@@ -3032,7 +3031,7 @@ const spanish_a2_1 = [
   },
   {
     word: "el vendaje",
-    definition: "the bandage, the dressing",
+    definition: "the bandage",
     audio: "audios/spanish/spanish_a2/el_vendaje.mp3",
   },
   {
@@ -3203,13 +3202,12 @@ const spanish_a2_1 = [
   },
   {
     word: "el adolescente",
-    definition: "the teenager, the adolescent",
+    definition: "the teenager",
     audio: "audios/spanish/spanish_a2/el_adolescente.mp3",
   },
   {
     word: "veían",
-    definition:
-      "(they) used to see, (they) were seeing, (you all) used to see, (you all) were seeing",
+    definition: "(they) used to see, (they) were seeing",
     audio: "audios/spanish/spanish_a2/veían.mp3",
   },
   {
@@ -3294,7 +3292,7 @@ const spanish_a2_1 = [
   },
   {
     word: "profundo",
-    definition: "deep (masc.), profound (masc.)",
+    definition: "deep (masc.)",
     audio: "audios/spanish/spanish_a2/profundo.mp3",
   },
   {
@@ -3304,8 +3302,7 @@ const spanish_a2_1 = [
   },
   {
     word: "se van",
-    definition:
-      "(they) leave, (they) are leaving, (you all) leave, (you all) are leaving",
+    definition: "(they) leave",
     audio: "audios/spanish/spanish_a2/se_van.mp3",
   },
   {
@@ -3320,8 +3317,7 @@ const spanish_a2_1 = [
   },
   {
     word: "se va",
-    definition:
-      "(he/she) leaves, (he/she) is leaving, (you) leave, (you) are leaving (formal)",
+    definition: "(he/she) leaves",
     audio: "audios/spanish/spanish_a2/se_va.mp3",
   },
   {
@@ -3406,7 +3402,7 @@ const spanish_a2_1 = [
   },
   {
     word: "vestir",
-    definition: "(to) decorate",
+    definition: "(to) dress",
     audio: "audios/spanish/spanish_a2/vestir.mp3",
   },
   {
@@ -3421,7 +3417,7 @@ const spanish_a2_1 = [
   },
   {
     word: "la tortilla",
-    definition: "the omelet, the tortilla",
+    definition: "the spanish omelet",
     audio: "audios/spanish/spanish_a2/la_tortilla.mp3",
   },
   {
@@ -3576,7 +3572,7 @@ const spanish_a2_1 = [
   },
   {
     word: "enterar",
-    definition: "inform",
+    definition: "to inform / notify",
     audio: "audios/spanish/spanish_a2/enterar.mp3",
   },
   {
@@ -3636,12 +3632,12 @@ const spanish_a2_1 = [
   },
   {
     word: "conocido",
-    definition: "met",
+    definition: "(have) met",
     audio: "audios/spanish/spanish_a2/conocido.mp3",
   },
   {
     word: "tenido",
-    definition: "gotten, had",
+    definition: "(have) had",
     audio: "audios/spanish/spanish_a2/tenido.mp3",
   },
   {
@@ -3671,7 +3667,7 @@ const spanish_a2_1 = [
   },
   {
     word: "dicho",
-    definition: "said, told",
+    definition: "(have) said, told",
     audio: "audios/spanish/spanish_a2/dicho.mp3",
   },
   {
@@ -3716,7 +3712,7 @@ const spanish_a2_1 = [
   },
   {
     word: "ocurrido",
-    definition: "happened",
+    definition: "(have) happened",
     audio: "audios/spanish/spanish_a2/ocurrido.mp3",
   },
   {
@@ -3801,7 +3797,7 @@ const spanish_a2_1 = [
   },
   {
     word: "bajito",
-    definition: "short (masc.)",
+    definition: "very short (masc.)",
     audio: "audios/spanish/spanish_a2/bajito.mp3",
   },
   {
@@ -3835,9 +3831,9 @@ const spanish_a2_1 = [
     audio: "audios/spanish/spanish_a2/rosa.mp3",
   },
   {
-    word: "pesca",
-    definition: "fishing",
-    audio: "audios/spanish/spanish_a2/pesca.mp3",
+    word: "la pesca",
+    definition: "the fishing",
+    audio: "audios/spanish/spanish_a2/la_pesca.mp3",
   },
   {
     word: "los abuelitos",
